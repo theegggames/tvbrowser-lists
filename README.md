@@ -1,6 +1,6 @@
 # tvbrowser-lists
 
-Block lists for the **Wavrush TV Browser** Android TV app (Wavrush TV browser).
+Block lists for the **VAZHI TV Browser** Android TV app (Wavrush TV browser).
 
 This repository is generated automatically. It holds the compiled ad and tracker block lists that the browser downloads, plus the scripts that build and sign them. It is public so that the app can download the files without signing in.
 
@@ -30,7 +30,7 @@ The compiled data in `feed/` is a derivative of these lists, so it stays availab
 
 The compiling engine, [adblock-rust](https://github.com/brave/adblock-rust) by Brave Software, is licensed under MPL 2.0.
 
-The scripts in `tools/` and the workflow are the work of the Wavrush TV Browser project.
+The scripts in `tools/` and the workflow are the work of the VAZHI TV Browser project.
 
 ## Reporting a wrongly blocked site
 
