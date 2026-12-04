@@ -1,6 +1,6 @@
 # tvbrowser-lists
 
-Block lists for the **VAZHI TV Browser** Android TV app (Wavrush TV browser).
+Block lists for the **VAZHI TV Browser** Android TV app (VAZHI TV browser).
 
 This repository is generated automatically. It holds the compiled ad and tracker block lists that the browser downloads, plus the scripts that build and sign them. It is public so that the app can download the files without signing in.
 
